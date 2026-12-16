@@ -1,0 +1,86 @@
+Paper 26.2 build 119 | ConcertShow 1.0.0
+仅摘录与本插件有关的断言、烟花与重启输出。控制台编码无法显示音符时以问号代替。
+
+测试插件断言和烟花时序
+[15:00:10 INFO]: [ConcertShow] Loading server plugin ConcertShow v1.0.0
+[15:00:10 INFO]: [ConcertShow] Enabling ConcertShow v1.0.0
+[15:00:10 INFO]: [ConcertShow] 演唱会管理已启用，已读取 2 首节目。
+[15:00:10 INFO]: [ShowProbe] CHECK OK restored stage
+[15:00:10 INFO]: [ShowProbe] CHECK OK restored point
+[15:00:10 INFO]: [ShowProbe] CHECK OK preview calls
+[15:00:11 INFO]: [ShowProbe] CHECK OK stale confirmation
+[15:00:11 INFO]: [ShowProbe] CHECK OK confirmed deletion
+[15:00:11 INFO]: [ShowProbe] CHECK OK singers
+[15:00:11 INFO]: [ShowProbe] CHECK OK permissions
+[15:00:11 INFO]: [ShowProbe] CHECK OK duplicate
+[15:00:11 INFO]: [ShowProbe] CHECK OK correction denied
+[15:00:11 INFO]: [ShowProbe] CHECK OK dashboard
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel NUMBER_KEY 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel SHIFT_LEFT 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel DOUBLE_CLICK 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel DROP 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel SWAP_OFFHAND 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK drag
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK close abort
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 20
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 0
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 12
+[15:00:11 INFO]: [ShowProbe] CHECK OK input protected
+[15:00:11 INFO]: [ShowProbe] CHECK OK gui to command
+[15:00:11 INFO]: [ShowProbe] CHECK OK command to gui
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 15
+[15:00:11 INFO]: [ShowProbe] CHECK OK monitor
+[15:00:11 INFO]: [ShowProbe] CHECK OK shapes
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 24
+[15:00:11 INFO]: [ShowProbe] CHECK OK sound settings
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 10
+[15:00:11 INFO]: [ShowProbe] CHECK OK sound paging
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 16
+[15:00:11 INFO]: [ShowProbe] CHECK OK confirmation
+[15:00:11 INFO]: [ShowProbe] CHECK OK cancel LEFT 29
+[15:00:12 INFO]: [ShowProbe] CHECK rocket STAR tick 24
+[15:00:12 INFO]: [ShowProbe] CHECK rocket CREEPER tick 24
+[15:00:12 INFO]: [ShowProbe] CHECK rocket BURST tick 24
+[15:00:12 INFO]: [ShowProbe] CHECK rocket STAR tick 26
+[15:00:12 INFO]: [ShowProbe] CHECK rocket CREEPER tick 28
+[15:00:12 INFO]: [ShowProbe] CHECK OK reward {DIAMOND=30, EMERALD=30, GOLD_INGOT=30}
+[15:00:12 INFO]: [ShowProbe] CHECK OK pickup
+[15:00:12 INFO]: [ShowProbe] CHECK OK pickup cancel
+[15:00:12 INFO]: [ShowProbe] CHECK OK hopper
+[15:00:12 INFO]: [ShowProbe] CHECK rocket BURST tick 30
+[15:00:12 INFO]: [ShowProbe] CHECK rocket CREEPER tick 32
+[15:00:12 INFO]: [ShowProbe] CHECK rocket BURST tick 36
+[15:00:12 INFO]: [ShowProbe] CHECK rocket BURST tick 42
+[15:00:17 INFO]: [ShowProbe] CHECK OK reward cleanup
+[15:00:17 INFO]: [ShowProbe] CHECK OK rockets {BURST-3=4, CREEPER-2=3, STAR-1=2}
+[15:00:17 INFO]: [ShowProbe] CHECK OK forced ballot
+[15:00:17 INFO]: [ShowProbe] CHECK OK reopen
+[15:00:17 INFO]: [ShowProbe] CHECK OK block normal end
+[15:00:17 INFO]: [ShowProbe] CHECK OK cancel LEFT 22
+[15:00:17 INFO]: [ShowProbe] CHECK OK submitted close
+[15:00:17 INFO]: [ShowProbe] CHECK OK score
+[15:00:17 INFO]: [ShowProbe] CHECK OK cocoa
+[15:00:22 INFO]: [ShowProbe] CHECK OK no failed fireworks
+[15:00:22 INFO]: [ShowProbe] CHECK OK cocoa cleanup
+[15:00:22 INFO]: [ShowProbe] CHECK FINISHED
+[15:00:30 INFO]: [ConcertShow] Disabling ConcertShow v1.0.0
+
+移除测试插件后重启
+[15:00:42 INFO]: [ConcertShow] Loading server plugin ConcertShow v1.0.0
+[15:00:42 INFO]: [ConcertShow] Enabling ConcertShow v1.0.0
+[15:00:42 INFO]: [ConcertShow] 演唱会管理已启用，已读取 2 首节目。
+[15:00:43 INFO]: ? world  8.00 / -56.00 / 8.00  朝向 90.0°  俯仰 15.0°
+[15:00:43 INFO]: ? p1 · STAR · 2 枚 · 间隔 0.1 秒 · 高度 1 · 已启用
+[15:00:43 INFO]: ? p2 · CREEPER · 3 枚 · 间隔 0.2 秒 · 高度 2 · 已启用
+[15:00:43 INFO]: ? p3 · BURST · 4 枚 · 间隔 0.3 秒 · 高度 3 · 已启用
+[15:00:43 INFO]: ? 《Star》 Alex、Bo · 进行中 · 强制 · 已评 0 人 · 未评 1 人 · 平均 暂无
+[15:00:43 INFO]: 还有 1 人未评分，可用 /concert end force。
+[15:00:43 INFO]: 确定强制结束《Star》？未评分 1 人。  30 秒内输入 /concert confirm 或点击 [确认]
+[15:00:43 INFO]: ? 《Star》 Alex、Bo · 已结束 · 没有有效评分 · 0 人 · 平均 暂无 · 无特效
+[15:00:43 INFO]: 没有进行中的节目。
+[15:00:43 INFO]: ? 历史场次：7
+[15:00:43 INFO]: ? 《Star》 Alex、Bo · 已结束 · 没有有效评分 · 0 人 · 平均 暂无 · 无特效
+[15:00:43 INFO]: ? 《Star》 Alex、Bo · 已结束 · 没有有效评分 · 0 人 · 平均 暂无 · 无特效
+[15:00:43 INFO]: ? 《Star》 Alex、Bo · 已结束 · 没有有效评分 · 0 人 · 平均 暂无 · 无特效
+[15:00:44 INFO]: [ConcertShow] Disabling ConcertShow v1.0.0

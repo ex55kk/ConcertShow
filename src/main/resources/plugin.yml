@@ -1,0 +1,19 @@
+name: ConcertShow
+version: 1.0.0
+main: cn.concertshow.ConcertShow
+api-version: '26.2'
+description: 演唱会节目、舞台与观众评分管理
+commands:
+  concert:
+    description: 演唱会总控和观众评分
+    usage: /concert help
+permissions:
+  concert.admin:
+    description: 管理演唱会
+    default: op
+  concert.vote:
+    description: 参与观众评分
+    default: true
+  concert.correct:
+    description: 允许管理员修正本轮已提交的评分并保留审计记录
+    default: op

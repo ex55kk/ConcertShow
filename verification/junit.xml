@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="cn.concertshow.ConcertTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-16T07:00:00.550Z" time="0.259">
+  <properties />
+  <testcase name="roundedAndCorrected()" classname="cn.concertshow.ConcertTest" time="0.086" />
+  <testcase name="voluntaryVotes()" classname="cn.concertshow.ConcertTest" time="0.005" />
+  <testcase name="pagesAndClickGuards()" classname="cn.concertshow.ConcertTest" time="0.005" />
+  <testcase name="parser()" classname="cn.concertshow.ConcertTest" time="0.003" />
+  <testcase name="volleySchedules()" classname="cn.concertshow.ConcertTest" time="0.002" />
+  <testcase name="storageKeepsBackupAndRefusesCorruption()" classname="cn.concertshow.ConcertTest" time="0.012" />
+  <testcase name="forcedVotesAndReconnect()" classname="cn.concertshow.ConcertTest" time="0.01" />
+  <testcase name="chatComponents()" classname="cn.concertshow.ConcertTest" time="0.025" />
+  <testcase name="settings()" classname="cn.concertshow.ConcertTest" time="0.073" />
+  <testcase name="positionAndPoints()" classname="cn.concertshow.ConcertTest" time="0.01" />
+  <testcase name="playlist()" classname="cn.concertshow.ConcertTest" time="0.003" />
+  <testcase name="scatter()" classname="cn.concertshow.ConcertTest" time="0.006" />
+  <testcase name="noVotes()" classname="cn.concertshow.ConcertTest" time="0.002" />
+  <system-out />
+  <system-err />
+</testsuite>

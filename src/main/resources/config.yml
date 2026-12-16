@@ -1,0 +1,20 @@
+# 合格线和默认模式可在总控面板中修改
+pass-score: 6.0
+default-mode: optional
+effects:
+  diamond: 30
+  emerald: 30
+  gold: 30
+  cocoa: 80
+  lifetime-ticks: 100
+  upward: 0.85
+  horizontal: 0.45
+sounds:
+  success:
+    key: minecraft:ui.toast.challenge_complete
+    volume: 1.0
+    pitch: 1.0
+  failure:
+    key: minecraft:entity.villager.no
+    volume: 1.0
+    pitch: 1.0
